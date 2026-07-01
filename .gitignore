@@ -1,0 +1,11 @@
+# Local secrets for development
+secrets.local.js
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS/editor
+.DS_Store
+Thumbs.db
